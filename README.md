@@ -90,6 +90,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0048-rotate-image](https://github.com/yashica1234/Leetcode/tree/master/0048-rotate-image) |
 | [0050-powx-n](https://github.com/yashica1234/Leetcode/tree/master/0050-powx-n) |
 | [0189-rotate-array](https://github.com/yashica1234/Leetcode/tree/master/0189-rotate-array) |
+| [0231-power-of-two](https://github.com/yashica1234/Leetcode/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/yashica1234/Leetcode/tree/master/0268-missing-number) |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/yashica1234/Leetcode/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 | [1922-count-good-numbers](https://github.com/yashica1234/Leetcode/tree/master/1922-count-good-numbers) |
@@ -140,6 +141,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0078-subsets](https://github.com/yashica1234/Leetcode/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/yashica1234/Leetcode/tree/master/0090-subsets-ii) |
 | [0136-single-number](https://github.com/yashica1234/Leetcode/tree/master/0136-single-number) |
+| [0231-power-of-two](https://github.com/yashica1234/Leetcode/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/yashica1234/Leetcode/tree/master/0268-missing-number) |
 | [2588-count-the-number-of-beautiful-subarrays](https://github.com/yashica1234/Leetcode/tree/master/2588-count-the-number-of-beautiful-subarrays) |
 | [3211-generate-binary-strings-without-adjacent-zeros](https://github.com/yashica1234/Leetcode/tree/master/3211-generate-binary-strings-without-adjacent-zeros) |
@@ -287,6 +289,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0002-add-two-numbers](https://github.com/yashica1234/Leetcode/tree/master/0002-add-two-numbers) |
 | [0050-powx-n](https://github.com/yashica1234/Leetcode/tree/master/0050-powx-n) |
 | [0206-reverse-linked-list](https://github.com/yashica1234/Leetcode/tree/master/0206-reverse-linked-list) |
+| [0231-power-of-two](https://github.com/yashica1234/Leetcode/tree/master/0231-power-of-two) |
 | [0234-palindrome-linked-list](https://github.com/yashica1234/Leetcode/tree/master/0234-palindrome-linked-list) |
 | [1922-count-good-numbers](https://github.com/yashica1234/Leetcode/tree/master/1922-count-good-numbers) |
 ## Backtracking
