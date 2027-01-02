@@ -159,6 +159,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0191-number-of-1-bits](https://github.com/yashica1234/Leetcode/tree/master/0191-number-of-1-bits) |
 | [0231-power-of-two](https://github.com/yashica1234/Leetcode/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/yashica1234/Leetcode/tree/master/0268-missing-number) |
+| [0461-hamming-distance](https://github.com/yashica1234/Leetcode/tree/master/0461-hamming-distance) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/yashica1234/Leetcode/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [2220-minimum-bit-flips-to-convert-number](https://github.com/yashica1234/Leetcode/tree/master/2220-minimum-bit-flips-to-convert-number) |
 | [2588-count-the-number-of-beautiful-subarrays](https://github.com/yashica1234/Leetcode/tree/master/2588-count-the-number-of-beautiful-subarrays) |
