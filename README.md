@@ -124,6 +124,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0560-subarray-sum-equals-k](https://github.com/yashica1234/Leetcode/tree/master/0560-subarray-sum-equals-k) |
 | [1512-number-of-good-pairs](https://github.com/yashica1234/Leetcode/tree/master/1512-number-of-good-pairs) |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/yashica1234/Leetcode/tree/master/1781-sum-of-beauty-of-all-substrings) |
+| [1796-second-largest-digit-in-a-string](https://github.com/yashica1234/Leetcode/tree/master/1796-second-largest-digit-in-a-string) |
 | [2588-count-the-number-of-beautiful-subarrays](https://github.com/yashica1234/Leetcode/tree/master/2588-count-the-number-of-beautiful-subarrays) |
 | [2965-find-missing-and-repeated-values](https://github.com/yashica1234/Leetcode/tree/master/2965-find-missing-and-repeated-values) |
 ## Binary Search
@@ -289,6 +290,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1021-remove-outermost-parentheses](https://github.com/yashica1234/Leetcode/tree/master/1021-remove-outermost-parentheses) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/yashica1234/Leetcode/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/yashica1234/Leetcode/tree/master/1781-sum-of-beauty-of-all-substrings) |
+| [1796-second-largest-digit-in-a-string](https://github.com/yashica1234/Leetcode/tree/master/1796-second-largest-digit-in-a-string) |
 | [3211-generate-binary-strings-without-adjacent-zeros](https://github.com/yashica1234/Leetcode/tree/master/3211-generate-binary-strings-without-adjacent-zeros) |
 | [3894-traffic-signal-color](https://github.com/yashica1234/Leetcode/tree/master/3894-traffic-signal-color) |
 ## Stack
